@@ -1,0 +1,31 @@
+# Secrets & Local Env (NEVER commit!)
+.env
+.env.local
+backend/.env
+frontend/.env.local
+backend/storage/settings.json
+
+# Generated media, videos & job caches
+backend/storage/jobs/
+backend/storage/tmp/
+*.mp4
+*.wav
+*.mp3
+
+# Bundled large binaries (>100MB rejected by GitHub)
+backend/bin/ffmpeg.exe
+backend/bin/ffprobe.exe
+
+# Python & Node dependencies / build outputs
+backend/.venv/
+backend/venv/
+**/__pycache__/
+*.pyc
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+.vscode/

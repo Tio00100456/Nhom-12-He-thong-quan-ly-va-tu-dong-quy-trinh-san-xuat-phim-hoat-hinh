@@ -1,0 +1,55 @@
+[
+  {
+    "series_id": "series_default",
+    "name": "Hành Trình Kỳ Diệu (Mặc định)",
+    "description": "Bộ nhân vật chuẩn cho các câu chuyện phiêu lưu, bí ẩn và cảm xúc.",
+    "created_at": 1734700000.0,
+    "characters": [
+      {
+        "character_id": "minh",
+        "name": "Minh",
+        "role": "Nhân vật chính (Hero)",
+        "voice": "vi-VN-NamMinhNeural",
+        "rate": "+2%",
+        "pitch": "+4Hz",
+        "palette": {
+          "skin": "#FDE4CC",
+          "hair": "#3E2723",
+          "shirt": "#D97706",
+          "accent": "#FEF3C7",
+          "eyes": "#23170E"
+        }
+      },
+      {
+        "character_id": "linh",
+        "name": "Linh",
+        "role": "Bạn đồng hành (Companion)",
+        "voice": "vi-VN-HoaiMyNeural",
+        "rate": "+4%",
+        "pitch": "+6Hz",
+        "palette": {
+          "skin": "#FFE7D4",
+          "hair": "#6D2849",
+          "shirt": "#E11D48",
+          "accent": "#FDE68A",
+          "eyes": "#3B1D2E"
+        }
+      },
+      {
+        "character_id": "bac_hung",
+        "name": "Bác Hùng",
+        "role": "Người dẫn đường (Mentor)",
+        "voice": "vi-VN-NamMinhNeural",
+        "rate": "-7%",
+        "pitch": "-14Hz",
+        "palette": {
+          "skin": "#F2CCA8",
+          "hair": "#94A3B8",
+          "shirt": "#0F766E",
+          "accent": "#FBBF24",
+          "eyes": "#1E293B"
+        }
+      }
+    ]
+  }
+]
